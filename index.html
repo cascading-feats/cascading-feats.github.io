@@ -21,8 +21,10 @@
 
     <link rel="stylesheet" type="text/css" media="all" href="assets/stylesheets/main_free.css" />
     <link rel="stylesheet" type="text/css" media="all" href="clarity/clarity.css" />
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.18.1/styles/foundation.min.css">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" rel="stylesheet">
+    <link href="assets/fontawesome-free-7.1.0-web/css/all.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inconsolata:wght@400;600;700&display=swap" rel="stylesheet">
 
     <style id="hero-anim-style">
     /* ===== Animated hero — self-contained JS/SVG recreation of assets/figures/hero.gif.
@@ -112,8 +114,8 @@
 
                     <div class="info" style="margin-top: 1.2em;">
                         <div>
-                            <a href="https://arxiv.org/abs/2606.26155" class="button icon" style="background-color: rgba(255, 255, 255, 0.45); box-shadow: 0 1px 6px rgba(0,0,0,0.12), inset 0 0 0 1px rgba(255,255,255,0.6);"> Paper <i class="fa-solid fa-book-open"></i></a>  &nbsp;&nbsp; 
-                            <a href="https://github.com/maty-bohacek/cascading-feats" class="button icon" style="background-color: rgba(255, 255, 255, 0.45); box-shadow: 0 1px 6px rgba(0,0,0,0.12), inset 0 0 0 1px rgba(255,255,255,0.6);">Code <i class="fa-solid fa-code"></i></a>  &nbsp;&nbsp; 
+                            <a href="https://arxiv.org/abs/2606.26155" class="button icon frosted">Paper <!-- open book, both pages filled (Font Awesome Free 6 "book-open", CC BY 4.0) --><svg class="btn-icon" viewBox="0 0 576 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M249.6 471.5c10.8 3.8 22.4-4.1 22.4-15.5V78.6c0-4.2-1.6-8.4-5-11C247.4 52 202.4 32 144 32C93.5 32 46.3 45.3 21.4 53.7C8.5 57.4 0 69.2 0 82.5V437c0 15.1 14.8 25.4 29.2 21.1C41.7 454.4 60.6 448 80 448c37.4 0 89.5 20.8 169.6 23.5zM326.4 471.5C406.5 468.8 458.6 448 496 448c19.4 0 38.3 6.4 50.8 10.1C561.2 462.4 576 452.1 576 437V82.5c0-13.3-8.5-25.1-21.4-28.8C529.7 45.3 482.5 32 432 32c-58.4 0-108.4 20-127.6 35.6c-3.3 2.7-4.4 6.9-4.4 11V456c0 11.4 11.7 19.3 22.4 15.5z"/></svg></a> &nbsp;&nbsp;
+                            <a href="https://github.com/maty-bohacek/cascading-feats" class="button icon frosted">Code <i class="fa-solid fa-code"></i></a>
                         </div>
                     </div>
                 </div>
@@ -1422,21 +1424,21 @@
 
 
     <div class="container blog main">
-        <hr class="section-divider">
         <h2>Citation</h2>
-<pre><code class="plaintext">@inproceedings{bohacek2026cascading,
-  title={Detecting and Controlling Sycophancy with Cascading Linear Features},
-  author={Bohacek, Maty and Jain, Rishub and Dufour, Nicholas and Leung, Thomas and Bregler, Christoph and Patel, Roma},
-  booktitle={arxiv},
-  year={2026}
-}</code></pre>
+        <br>
+<pre><code class="plaintext">@article{bohacek2026cascading,
+    title        = {Detecting and Controlling Sycophancy with Cascading Linear
+                    Features},
+    author       = {Bohacek, Maty and Jain, Rishub and Dufour, Nicholas and Leung, Thomas
+                    and Bregler, Christoph and Patel, Roma},
+    journal      = {arXiv preprint arXiv:2606.26155},
+    year         = {2026}
+  }</code></pre>
     </div>
 
-    <!-- Acknowledgements -->
-    <div class="container blog main" style="padding-top: 3vh;">
-        <hr class="section-divider">
-        <h2>Acknowledgements</h2>
-        <p class="text" style="font-size: 90%; color: #666;">
+    <div class="container blog main">
+        <h2>Acknowledgments</h2>
+        <p class="text fnote">
             The authors would hereby like to thank the following colleagues, listed in alphabetical order, for helpful discussions: Stephanie Chan, Andrew Lampinen, Tom Lieberum, Neel Nanda, Senthooran Rajamanoharan, Nino Scherrer, and Jasper Snoek.
         </p>
     </div>
@@ -1447,13 +1449,11 @@
     <footer>
         <div class="container">
             <p style="font-size: small; text-align: center;">
-                Last updated June 2026. This website is inspired by the <a href="https://shikun.io/projects/clarity" style="font-size: small;">Clarity Template</a>.
+                Last updated December 2026. This website is built on the modified <a href="https://shikun.io/projects/clarity" style="font-size: small;">Clarity Template</a>.
             </p>
         </div>
     </footer>
 
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/9.18.1/highlight.min.js"></script>
-    <script>hljs.initHighlightingOnLoad();</script>
     <script src="clarity/clarity.js"></script>
     <script src="assets/scripts/main.js"></script>
 </body>
