@@ -30,7 +30,7 @@
     /* ===== Animated hero — self-contained JS/SVG recreation of assets/figures/hero.gif.
        Everything is scoped under #hero-anim so it cannot affect the rest of the page. ===== */
     #hero-anim{
-      --bg:#e0e4e6; --ink:#1c1c1e; --red:#b81f12; --axis:#8c8c8c;
+      --bg:#fcfdfd; /* the hero panel: 90% white over the #E0E4E6 band */ --ink:#1c1c1e; --red:#b81f12; --axis:#8c8c8c;
       --l0-border:#4a4a4a; --l1-border:#d3795f; --l2-border:#bc3c25; --curve-black:#1d1d1f;
       position:relative; width:100%; height:0; padding-bottom:91.875%; /* 735/800 keeps the GIF aspect */
       overflow:hidden; background:var(--bg);
@@ -96,6 +96,7 @@
         <div class="blog-title">
             <div class="blog-intro">
                 <div>
+                    <p class="venue">Under Review</p>
                     <h1 class="title" style="font-weight: 700;"><b style="font-weight: 700; -webkit-text-stroke: 1.1px currentColor; paint-order: stroke fill;">Detecting and Controlling Sycophancy with Cascading Linear Features</b></h1>
                     <p class="author">
                         <a href="https://matybohacek.com">Maty Bohacek</a><sup>1,2</sup>,
@@ -121,7 +122,8 @@
                 </div>
             </div>
 
-            <div class="blog-cover" style="width: 100% !important; overflow: hidden;">
+            <div class="blog-cover" style="width: 100% !important; overflow: hidden; align-items: center;">
+              <div class="cover-frame">
                 <!-- Animated hero (pure JS/SVG) — replaces assets/figures/hero.gif. Self-contained & scoped. -->
                 <div id="hero-anim" role="img" aria-label="Animated figure: a user request cascades into increasingly sycophantic model responses (L=0 to L=2), shown alongside a plot where a monotonic 'glazing' feature emerges among non-monotonic features.">
                   <div class="ha-stage">
@@ -221,6 +223,7 @@
 
                   </div><!-- /ha-stage -->
                 </div><!-- /hero-anim -->
+              </div><!-- /cover-frame -->
 
                 <script>
                 (function(){
