@@ -30,7 +30,7 @@
     /* ===== Animated hero — self-contained JS/SVG recreation of assets/figures/hero.gif.
        Everything is scoped under #hero-anim so it cannot affect the rest of the page. ===== */
     #hero-anim{
-      --bg:#e0e4e6; --ink:#1c1c1e; --red:#b81f12; --axis:#8c8c8c;
+      --bg:#fcfdfd; /* the hero panel: 90% white over the #E0E4E6 band */ --ink:#1c1c1e; --red:#b81f12; --axis:#8c8c8c;
       --l0-border:#4a4a4a; --l1-border:#d3795f; --l2-border:#bc3c25; --curve-black:#1d1d1f;
       position:relative; width:100%; height:0; padding-bottom:91.875%; /* 735/800 keeps the GIF aspect */
       overflow:hidden; background:var(--bg);
@@ -96,6 +96,7 @@
         <div class="blog-title">
             <div class="blog-intro">
                 <div>
+                    <p class="venue">Under Review</p>
                     <h1 class="title" style="font-weight: 700;"><b style="font-weight: 700; -webkit-text-stroke: 1.1px currentColor; paint-order: stroke fill;">Detecting and Controlling Sycophancy with Cascading Linear Features</b></h1>
                     <p class="author">
                         <a href="https://matybohacek.com">Maty Bohacek</a><sup>1,2</sup>,
@@ -114,14 +115,16 @@
 
                     <div class="info" style="margin-top: 1.2em;">
                         <div>
-                            <a href="https://arxiv.org/abs/2606.26155" class="button icon frosted">Paper <!-- open book, both pages filled (Font Awesome Free 6 "book-open", CC BY 4.0) --><svg class="btn-icon" viewBox="0 0 576 512" aria-hidden="true" focusable="false"><path fill="currentColor" d="M249.6 471.5c10.8 3.8 22.4-4.1 22.4-15.5V78.6c0-4.2-1.6-8.4-5-11C247.4 52 202.4 32 144 32C93.5 32 46.3 45.3 21.4 53.7C8.5 57.4 0 69.2 0 82.5V437c0 15.1 14.8 25.4 29.2 21.1C41.7 454.4 60.6 448 80 448c37.4 0 89.5 20.8 169.6 23.5zM326.4 471.5C406.5 468.8 458.6 448 496 448c19.4 0 38.3 6.4 50.8 10.1C561.2 462.4 576 452.1 576 437V82.5c0-13.3-8.5-25.1-21.4-28.8C529.7 45.3 482.5 32 432 32c-58.4 0-108.4 20-127.6 35.6c-3.3 2.7-4.4 6.9-4.4 11V456c0 11.4 11.7 19.3 22.4 15.5z"/></svg></a> &nbsp;&nbsp;
-                            <a href="https://github.com/maty-bohacek/cascading-feats" class="button icon frosted">Code <i class="fa-solid fa-code"></i></a>
+                            <!-- Button icons: Lucide (lucide.dev), ISC License, (c) Lucide Icons and Contributors. -->
+                            <a href="https://arxiv.org/abs/2606.26155" class="button icon frosted"><svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v16" /><path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" /></svg>Paper</a> &nbsp;&nbsp;
+                            <a href="https://github.com/maty-bohacek/cascading-feats" class="button icon frosted"><svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m18 16 4-4-4-4" /><path d="m6 8-4 4 4 4" /><path d="m14.5 4-5 16" /></svg>Code</a>
                         </div>
                     </div>
                 </div>
             </div>
 
-            <div class="blog-cover" style="width: 100% !important; overflow: hidden;">
+            <div class="blog-cover" style="width: 100% !important; overflow: hidden; align-items: center;">
+              <div class="cover-frame">
                 <!-- Animated hero (pure JS/SVG) — replaces assets/figures/hero.gif. Self-contained & scoped. -->
                 <div id="hero-anim" role="img" aria-label="Animated figure: a user request cascades into increasingly sycophantic model responses (L=0 to L=2), shown alongside a plot where a monotonic 'glazing' feature emerges among non-monotonic features.">
                   <div class="ha-stage">
@@ -221,6 +224,7 @@
 
                   </div><!-- /ha-stage -->
                 </div><!-- /hero-anim -->
+              </div><!-- /cover-frame -->
 
                 <script>
                 (function(){
